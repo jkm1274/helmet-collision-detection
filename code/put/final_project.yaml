@@ -1,0 +1,16 @@
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+path: ../datasets/nfl # dataset root dir
+train: train_nfl.txt # SPLIT INTO TRAIN AND VALIDATION DATASETS; train images (relative to 'path') 128 images
+val: val_nfl.txt # val images (relative to 'path') 128 images
+test: test_nfl.txt # test images (optional)
+
+# Classes
+nc: 5 # number of classes
+names:
+  [
+    "Helmet",
+    "Helmet-Blurred",
+    "Helmet-Difficult",
+    "Helmet-Sideline",
+    "Helmet-Partial",
+  ]
